@@ -121,10 +121,21 @@ export default function DashboardPage() {
                                 </div>
                             </li>
                             <li className="flex items-start gap-3">
-                                <div className="w-5 h-5 rounded-full border-2 border-white/30 mt-0.5 flex-shrink-0" />
-                                <div>
-                                    <p className="font-medium text-foreground/60">Contract Management</p>
-                                    <p className="text-sm text-foreground/40">Create and manage API contracts</p>
+                                <svg className="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                <div className="flex-1">
+                                    <p className="font-medium">Contract Management</p>
+                                    <p className="text-sm text-foreground/60 mb-2">Create and manage API contracts</p>
+                                    <a
+                                        href="/contracts"
+                                        className="inline-flex items-center text-sm text-indigo-400 hover:text-indigo-300 transition-colors"
+                                    >
+                                        View Contracts
+                                        <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                                        </svg>
+                                    </a>
                                 </div>
                             </li>
                             <li className="flex items-start gap-3">
