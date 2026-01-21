@@ -131,7 +131,7 @@ export default function RegisterPage() {
                     <Input
                         label="Full Name"
                         type="text"
-                        placeholder="John Doe"
+                        placeholder=" "
                         value={formData.fullName}
                         onChange={(e) => handleChange('fullName', e.target.value)}
                         error={formErrors.fullName}
@@ -146,7 +146,7 @@ export default function RegisterPage() {
                     <Input
                         label="Email"
                         type="email"
-                        placeholder="you@example.com"
+                        placeholder="  "
                         value={formData.email}
                         onChange={(e) => handleChange('email', e.target.value)}
                         error={formErrors.email}
@@ -161,7 +161,7 @@ export default function RegisterPage() {
                     <Input
                         label="Password"
                         type="password"
-                        placeholder="••••••••"
+                        placeholder=" "
                         value={formData.password}
                         onChange={(e) => handleChange('password', e.target.value)}
                         error={formErrors.password}
@@ -191,7 +191,7 @@ export default function RegisterPage() {
                     <Input
                         label="Confirm Password"
                         type="password"
-                        placeholder="••••••••"
+                        placeholder=" "
                         value={formData.confirmPassword}
                         onChange={(e) => handleChange('confirmPassword', e.target.value)}
                         error={formErrors.confirmPassword}
@@ -205,7 +205,7 @@ export default function RegisterPage() {
                             <Input
                                 label="Organization Name"
                                 type="text"
-                                placeholder="Acme Corporation"
+                                placeholder=" "
                                 value={formData.organizationName}
                                 onChange={(e) => handleChange('organizationName', e.target.value)}
                                 error={formErrors.organizationName}
@@ -220,7 +220,7 @@ export default function RegisterPage() {
                             <Input
                                 label="Organization Slug"
                                 type="text"
-                                placeholder="acme-corp"
+                                placeholder=" "
                                 value={formData.organizationSlug}
                                 onChange={(e) => handleChange('organizationSlug', slugify(e.target.value))}
                                 error={formErrors.organizationSlug}
