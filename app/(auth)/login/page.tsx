@@ -77,7 +77,7 @@ export default function LoginPage() {
                     <Input
                         label="Email"
                         type="email"
-                        placeholder="you@example.com"
+                        placeholder=" "
                         value={formData.email}
                         onChange={(e) => handleChange('email', e.target.value)}
                         error={formErrors.email}
@@ -92,7 +92,7 @@ export default function LoginPage() {
                     <Input
                         label="Password"
                         type="password"
-                        placeholder="••••••••"
+                        placeholder=" "
                         value={formData.password}
                         onChange={(e) => handleChange('password', e.target.value)}
                         error={formErrors.password}

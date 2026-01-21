@@ -106,7 +106,7 @@ export default function DashboardPage() {
                     <CardHeader>
                         <CardTitle>Getting Started</CardTitle>
                         <CardDescription>
-                            Your authentication system is working! Next steps:
+                            You are now logged in!
                         </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -116,7 +116,7 @@ export default function DashboardPage() {
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
                                 <div>
-                                    <p className="font-medium">Authentication Complete</p>
+                                    <p className="font-medium">Successful</p>
                                     <p className="text-sm text-foreground/60">Login and registration are fully functional</p>
                                 </div>
                             </li>
